@@ -7,6 +7,8 @@
 
 *Transforming supplier data into actionable governance decisions.*
 
+[![Launch live dashboard](https://img.shields.io/badge/Launch_Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://supply-chain-governance-ywpo79wqjcfuq2x37ncmej.streamlit.app/)
+
 </div>
 
 ---
